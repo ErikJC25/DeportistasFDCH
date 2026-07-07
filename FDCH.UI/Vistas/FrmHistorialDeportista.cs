@@ -35,6 +35,11 @@ namespace FDCH.UI.Vistas
                 dataGridView1.Columns["colEditar"].Visible = false;
             }
 
+            if (_frmprincipal._usuarioAutenticado.rol == "consultor")
+            {
+                btnExportarDeportista.Visible = false;
+            }
+
             CargarDatosEnDataGridView();
         }
 

@@ -30,6 +30,11 @@ namespace FDCH.UI.Vistas
             {
                 dataGridView1.Columns["colEditar"].Visible = false;
             }
+
+            if (_frmprincipal._usuarioAutenticado.rol == "consultor")
+            {
+                btnExportarWord.Visible = false;
+            }
         }
 
         private void txtCedula_Enter(object sender, EventArgs e)

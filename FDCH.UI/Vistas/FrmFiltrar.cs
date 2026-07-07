@@ -29,6 +29,11 @@ namespace FDCH.UI.Vistas
             }
 
             _frmprincipal = frmprincipal;
+
+            if (_frmprincipal._usuarioAutenticado.rol == "consultor")
+            {
+                btnExportarWord.Visible = false;
+            }
         }
 
         private void chkAntiguoActual_CheckedChanged(object sender, EventArgs e)

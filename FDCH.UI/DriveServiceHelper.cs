@@ -22,13 +22,13 @@ namespace FDCH.UI
         {
             if (_service != null) return _service;
 
-            // Se define la ruta base, que es el directorio de la base de datos.
+            
             string dbDirectory = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Archivos");
 
             // credentials.json está dentro de la carpeta Archivos
             string credentialsPath = Path.Combine(dbDirectory, "credentials.json");
 
-            // ⚡ Aquí indicamos la carpeta "token.json" (Google la usará como directorio)
+            // Aquí indicamos la carpeta "token.json" (Google la usará como directorio)
             string tokenPath = Path.Combine(dbDirectory, "token.json");
 
             if (!File.Exists(credentialsPath))
@@ -70,7 +70,6 @@ namespace FDCH.UI
             }
         }
 
-        // 🔹 Subir archivo con timestamp y evitar duplicados
         // 🔹 Subir archivo con timestamp y evitar duplicados
         public static async Task<string> UploadFile(string filePath, string folderId = null)
         {

@@ -105,13 +105,13 @@ namespace FDCH.UI
         {
             DataTable dt = new DataTable();
 
-            // 🚀 Exportamos solo las 26 columnas intermedias (del índice 6 al 31 incluido)
+            // Exportamos solo las 26 columnas intermedias 
             for (int i = 6; i < dgv.Columns.Count - 1; i++)
             {
                 dt.Columns.Add(dgv.Columns[i].HeaderText);
             }
 
-            // 🚀 Llenamos las filas con esas mismas columnas
+            // Llenamos las filas con esas mismas columnas
             foreach (DataGridViewRow row in dgv.Rows)
             {
                 if (!row.IsNewRow)
